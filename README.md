@@ -10,6 +10,12 @@
 
 [下载游戏宣传片](https://github.com/huangxin-design/after-hours-hell-godot/releases/download/trailer-20261119/AfterHoursHell-Gameplay-Trailer.mp4)　·　[浏览 3D 游戏资产](#第一层的-19-件-3d-资产)　·　[AI 游戏开发复盘与原创 Skill](#项目组原创-skill)
 
+## 2026 群核科技 Aholo 全球 3D AI 黑客松
+
+《地狱也得下班》荣获**全球三等奖**。作品在[官网获奖名单](https://www.aholo.cn/hackathon/award#wn-rank-3)中署名为「黄花鱼Blender」。
+
+[![群核科技 Aholo 官网三等奖名单，左侧为黄花鱼Blender的《地狱也得下班》](docs/images/aholo-third-prize.webp)](https://www.aholo.cn/hackathon/award#wn-rank-3)
+
 ## 试玩第一层「油锅地狱」
 
 **15.6 秒走一遍下班路。** 退件包贴着熔岩桥冲过来。到了甩锅机前，锅仔举锅反弹，小默留下替身，椅哥顺势躺平。再往前，一杯续命奶茶放在会塌的地板上，回程还要看准两道闸杆的空当。

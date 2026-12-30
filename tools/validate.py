@@ -31,6 +31,7 @@ REVIEWED_PREVIEWS = {
     "docs/gallery/printer-ejection-v012.webp": "d9078346d9816573912f3473a75c9dc5f27e47513e46dba57eede373a9e7f69a",
     "docs/gallery/yige-dodge-v013.webp": "ad70af275c1eea4703c91fab2d0137e0bcb0f3e78a437524f1028bfd11a5284e",
     "docs/images/after-hours.webp": "db51425353e8c11e303f71d834c4073dcbc241b187ade91a69f031bd56574298",
+    "docs/images/aholo-third-prize.webp": "2985c84ef5375ec69d3864ed5e63f3a9d7faca001feef6bb8222d9b850bcc2fb",
     "docs/images/furnace-v011.webp": "e5683ba2ede7c43b733989056aa3127dbd709c395f7935c43acc31f953f5173c",
     "docs/images/guozai-print-study.webp": "ecaf06034b3228f072ac494fca76238070d2c0ac11544b9915c9f47aac6d0e21",
     "docs/images/milk-tea.webp": "afe67c998fcc233ae5e6ff790182d8d39c4d43b641d6cd39b719ee1fa55ba7f2",
