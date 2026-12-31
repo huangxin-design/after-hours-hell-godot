@@ -1,4 +1,4 @@
-# 地狱也得下班
+# 群核全球三等奖｜地狱也得下班
 
 [![群核科技 Aholo 官网三等奖名单，左侧为黄花鱼Blender的《地狱也得下班》](docs/images/aholo-third-prize.webp)](https://www.aholo.cn/hackathon/award#wn-rank-3)
 
